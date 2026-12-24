@@ -1,10 +1,10 @@
 *GHV1*
 ID=HRD.GHVER
-VER=1.05
+VER=1.06
 BUILD=001
 DATE=2026-12-24
 TITLE=GitHub Version
 NOTE=Needs MDOS 7.47 BLD 026 or later
 NOTE=This is a test, unrelated to ROS and CFG
 FILE=GHVER
-SIZE=14976
+SIZE=15232
