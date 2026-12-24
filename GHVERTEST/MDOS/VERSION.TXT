@@ -1,0 +1,6 @@
+*GHV1*
+ID=HRD.MDOS
+VER=7.46
+TITLE=Geneve MDOS
+NOTE=This is a test of GHVER, not a release notice
+NOTE=It is unrelated to ROS and CFG
