@@ -1,0 +1,8 @@
+*GHV1*
+ID=HRD.INDIGO
+VER=1.01
+DATE=2026-12-24
+TITLE=Indigo sample
+NOTE=This is a test, unrelated to ROS and CFG
+FILE=INDIGO
+SIZE=384

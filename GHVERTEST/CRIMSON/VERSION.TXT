@@ -1,0 +1,8 @@
+*GHV1*
+ID=HRD.CRIMSON
+VER=1.00
+DATE=2026-12-24
+TITLE=Crimson sample
+NOTE=This is a test, unrelated to ROS and CFG
+FILE=CRIMSON
+SIZE=384

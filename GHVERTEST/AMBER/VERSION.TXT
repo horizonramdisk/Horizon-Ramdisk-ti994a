@@ -1,0 +1,9 @@
+*GHV1*
+ID=HRD.AMBER
+VER=1.00
+BUILD=002
+DATE=2026-12-24
+TITLE=Amber sample
+NOTE=This is a test, unrelated to ROS and CFG
+FILE=AMBER
+SIZE=384
