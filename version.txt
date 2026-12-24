@@ -1,1 +1,7 @@
 010403
+DATE=2026-12-24
+MINMDOS=7.47
+SIZE=5248
+FILE=GHVER
+NOTE=This is a test of the GHVER version check
+NOTE=It is unrelated to ROS and CFG
